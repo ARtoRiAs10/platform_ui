@@ -1,0 +1,12 @@
+{
+  "name": "platform-ui",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Framework-free UI component platform: tokens, components, accessible interactions, tested logic",
+  "scripts": {
+    "test": "node --test tests/ui.test.cjs tests/bdd/platform-ui.bdd.test.cjs",
+    "bench": "bash benchmarks/bench.sh",
+    "serve": "python3 -m http.server 8080"
+  },
+  "license": "GPL-3.0-or-later"
+}
